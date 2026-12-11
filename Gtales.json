@@ -77,6 +77,12 @@
     "A2VU4-U4VZQ-54ZXI-CL4ID",
     "2OGPO-XE2BF-HYV5D-42GQA"
   ],
+    "protected_files": [
+    "Interface.u",
+    "Interface.xdat"
+
+    
+  ],
   "files": [
     {
       "name": "system-eu/LineageEffect.u",
